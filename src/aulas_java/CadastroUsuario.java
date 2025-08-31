@@ -10,7 +10,7 @@ public class CadastroUsuario {
 		int idadeFormat = Integer.parseInt(idade);
 		double salarioFormat = Double.parseDouble(salario);
 		
-		String msg = String.format("Usuario: " + nome + " Idade: " + idadeFormat + "Salario: " + "%.2f", salarioFormat );
+		String msg = String.format("Usuario: " + nome + " Idade: " + idadeFormat + " Salario: " + "%.2f", salarioFormat );
 		System.out.println(msg);		
 
 	}

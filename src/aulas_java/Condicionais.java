@@ -73,6 +73,7 @@ public class Condicionais {
 			System.out.println("acesso negado");
 		}
 		
+		sc.close();
 	}
 
 }
